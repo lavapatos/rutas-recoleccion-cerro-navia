@@ -1,0 +1,3104 @@
+{
+ "highs": {
+  "estado": "Optimal",
+  "segundos": 44.2,
+  "objetivo_m": 8875.959,
+  "cota_inferior_m": 8875.959,
+  "brecha": 0.0,
+  "nodos_bb": 1
+ },
+ "inicio": [
+  "5184893818"
+ ],
+ "fin": [
+  "275516122"
+ ],
+ "metros_total": 8876.0,
+ "metros_calles_obligatorias": 6868.0,
+ "metros_extra": 2008.0,
+ "nodos_sin_balance": 0,
+ "calles_sin_cubrir": [],
+ "calles_no_alcanzadas_desde_inicio": [],
+ "arcos_usados": [
+  {
+   "arco": 0,
+   "de": "282133505",
+   "a": "282134025",
+   "nombre": "Jorge Washington",
+   "largo_m": 131.067,
+   "veces": 1
+  },
+  {
+   "arco": 2,
+   "de": "282134025",
+   "a": "13902950299",
+   "nombre": "Jorge Washington",
+   "largo_m": 106.318,
+   "veces": 1
+  },
+  {
+   "arco": 4,
+   "de": "13902950299",
+   "a": "282133971",
+   "nombre": "Jorge Washington",
+   "largo_m": 6.223,
+   "veces": 1
+  },
+  {
+   "arco": 6,
+   "de": "282133971",
+   "a": "282134125",
+   "nombre": "Jorge Washington",
+   "largo_m": 121.041,
+   "veces": 1
+  },
+  {
+   "arco": 8,
+   "de": "282134125",
+   "a": "5197339186",
+   "nombre": "Jorge Washington",
+   "largo_m": 31.482,
+   "veces": 1
+  },
+  {
+   "arco": 10,
+   "de": "5197339186",
+   "a": "9130899377",
+   "nombre": "Jorge Washington",
+   "largo_m": 50.406,
+   "veces": 1
+  },
+  {
+   "arco": 12,
+   "de": "9130899377",
+   "a": "5197339185",
+   "nombre": "Jorge Washington",
+   "largo_m": 3.371,
+   "veces": 1
+  },
+  {
+   "arco": 14,
+   "de": "5197339185",
+   "a": "275515425",
+   "nombre": "Jorge Washington",
+   "largo_m": 14.569,
+   "veces": 1
+  },
+  {
+   "arco": 163,
+   "de": "275517753",
+   "a": "9198785041",
+   "nombre": "Padre Hurtado",
+   "largo_m": 45.884,
+   "veces": 1
+  },
+  {
+   "arco": 164,
+   "de": "9198785041",
+   "a": "13900426459",
+   "nombre": "Padre Hurtado",
+   "largo_m": 2.062,
+   "veces": 1
+  },
+  {
+   "arco": 165,
+   "de": "13900426459",
+   "a": "275517749",
+   "nombre": "Padre Hurtado",
+   "largo_m": 7.274,
+   "veces": 1
+  },
+  {
+   "arco": 215,
+   "de": "9198778160",
+   "a": "275518136",
+   "nombre": "San Juan",
+   "largo_m": 6.91,
+   "veces": 1
+  },
+  {
+   "arco": 217,
+   "de": "2072455767",
+   "a": "9198778160",
+   "nombre": "San Juan",
+   "largo_m": 6.904,
+   "veces": 1
+  },
+  {
+   "arco": 219,
+   "de": "9198778159",
+   "a": "2072455767",
+   "nombre": "San Juan",
+   "largo_m": 7.544,
+   "veces": 1
+  },
+  {
+   "arco": 221,
+   "de": "9198778161",
+   "a": "9198778159",
+   "nombre": "San Juan",
+   "largo_m": 7.536,
+   "veces": 1
+  },
+  {
+   "arco": 223,
+   "de": "9198778157",
+   "a": "9198778161",
+   "nombre": "San Juan",
+   "largo_m": 9.09,
+   "veces": 1
+  },
+  {
+   "arco": 225,
+   "de": "9198778158",
+   "a": "9198778157",
+   "nombre": "San Juan",
+   "largo_m": 9.097,
+   "veces": 1
+  },
+  {
+   "arco": 227,
+   "de": "9198778154",
+   "a": "9198778158",
+   "nombre": "San Juan",
+   "largo_m": 4.983,
+   "veces": 1
+  },
+  {
+   "arco": 229,
+   "de": "9198778155",
+   "a": "9198778154",
+   "nombre": "San Juan",
+   "largo_m": 5.005,
+   "veces": 1
+  },
+  {
+   "arco": 231,
+   "de": "9198778153",
+   "a": "9198778155",
+   "nombre": "San Juan",
+   "largo_m": 6.922,
+   "veces": 1
+  },
+  {
+   "arco": 233,
+   "de": "9198778152",
+   "a": "9198778153",
+   "nombre": "San Juan",
+   "largo_m": 6.955,
+   "veces": 1
+  },
+  {
+   "arco": 235,
+   "de": "9198778156",
+   "a": "9198778152",
+   "nombre": "San Juan",
+   "largo_m": 6.951,
+   "veces": 1
+  },
+  {
+   "arco": 237,
+   "de": "9198778151",
+   "a": "9198778156",
+   "nombre": "San Juan",
+   "largo_m": 12.257,
+   "veces": 1
+  },
+  {
+   "arco": 239,
+   "de": "9198778149",
+   "a": "9198778151",
+   "nombre": "San Juan",
+   "largo_m": 6.115,
+   "veces": 1
+  },
+  {
+   "arco": 241,
+   "de": "275518162",
+   "a": "9198778149",
+   "nombre": "San Juan",
+   "largo_m": 6.112,
+   "veces": 1
+  },
+  {
+   "arco": 242,
+   "de": "275518162",
+   "a": "9198778148",
+   "nombre": "San Juan",
+   "largo_m": 6.216,
+   "veces": 1
+  },
+  {
+   "arco": 243,
+   "de": "9198778148",
+   "a": "275518162",
+   "nombre": "San Juan",
+   "largo_m": 6.216,
+   "veces": 1
+  },
+  {
+   "arco": 244,
+   "de": "9198778148",
+   "a": "9198778147",
+   "nombre": "San Juan",
+   "largo_m": 6.228,
+   "veces": 1
+  },
+  {
+   "arco": 245,
+   "de": "9198778147",
+   "a": "9198778148",
+   "nombre": "San Juan",
+   "largo_m": 6.228,
+   "veces": 1
+  },
+  {
+   "arco": 246,
+   "de": "9198778147",
+   "a": "9198778150",
+   "nombre": "San Juan",
+   "largo_m": 6.234,
+   "veces": 1
+  },
+  {
+   "arco": 247,
+   "de": "9198778150",
+   "a": "9198778147",
+   "nombre": "San Juan",
+   "largo_m": 6.234,
+   "veces": 1
+  },
+  {
+   "arco": 248,
+   "de": "9198778150",
+   "a": "9198778145",
+   "nombre": "San Juan",
+   "largo_m": 9.703,
+   "veces": 1
+  },
+  {
+   "arco": 249,
+   "de": "9198778145",
+   "a": "9198778150",
+   "nombre": "San Juan",
+   "largo_m": 9.703,
+   "veces": 1
+  },
+  {
+   "arco": 250,
+   "de": "9198778145",
+   "a": "9198778143",
+   "nombre": "San Juan",
+   "largo_m": 4.85,
+   "veces": 1
+  },
+  {
+   "arco": 251,
+   "de": "9198778143",
+   "a": "9198778145",
+   "nombre": "San Juan",
+   "largo_m": 4.85,
+   "veces": 1
+  },
+  {
+   "arco": 252,
+   "de": "9198778143",
+   "a": "9198778146",
+   "nombre": "San Juan",
+   "largo_m": 4.849,
+   "veces": 1
+  },
+  {
+   "arco": 253,
+   "de": "9198778146",
+   "a": "9198778143",
+   "nombre": "San Juan",
+   "largo_m": 4.849,
+   "veces": 1
+  },
+  {
+   "arco": 254,
+   "de": "9198778146",
+   "a": "9198778142",
+   "nombre": "San Juan",
+   "largo_m": 8.644,
+   "veces": 1
+  },
+  {
+   "arco": 255,
+   "de": "9198778142",
+   "a": "9198778146",
+   "nombre": "San Juan",
+   "largo_m": 8.644,
+   "veces": 1
+  },
+  {
+   "arco": 256,
+   "de": "9198778142",
+   "a": "9198778141",
+   "nombre": "San Juan",
+   "largo_m": 8.655,
+   "veces": 1
+  },
+  {
+   "arco": 257,
+   "de": "9198778141",
+   "a": "9198778142",
+   "nombre": "San Juan",
+   "largo_m": 8.655,
+   "veces": 1
+  },
+  {
+   "arco": 258,
+   "de": "9198778141",
+   "a": "9198778144",
+   "nombre": "San Juan",
+   "largo_m": 8.658,
+   "veces": 1
+  },
+  {
+   "arco": 259,
+   "de": "9198778144",
+   "a": "9198778141",
+   "nombre": "San Juan",
+   "largo_m": 8.658,
+   "veces": 1
+  },
+  {
+   "arco": 260,
+   "de": "9198778144",
+   "a": "9198778139",
+   "nombre": "San Juan",
+   "largo_m": 8.371,
+   "veces": 1
+  },
+  {
+   "arco": 261,
+   "de": "9198778139",
+   "a": "9198778144",
+   "nombre": "San Juan",
+   "largo_m": 8.371,
+   "veces": 1
+  },
+  {
+   "arco": 262,
+   "de": "9198778139",
+   "a": "9198778138",
+   "nombre": "San Juan",
+   "largo_m": 8.379,
+   "veces": 1
+  },
+  {
+   "arco": 263,
+   "de": "9198778138",
+   "a": "9198778139",
+   "nombre": "San Juan",
+   "largo_m": 8.379,
+   "veces": 1
+  },
+  {
+   "arco": 264,
+   "de": "9198778138",
+   "a": "9198778140",
+   "nombre": "San Juan",
+   "largo_m": 8.372,
+   "veces": 1
+  },
+  {
+   "arco": 265,
+   "de": "9198778140",
+   "a": "9198778138",
+   "nombre": "San Juan",
+   "largo_m": 8.372,
+   "veces": 1
+  },
+  {
+   "arco": 266,
+   "de": "9198778140",
+   "a": "9198778136",
+   "nombre": "San Juan",
+   "largo_m": 8.469,
+   "veces": 1
+  },
+  {
+   "arco": 267,
+   "de": "9198778136",
+   "a": "9198778140",
+   "nombre": "San Juan",
+   "largo_m": 8.469,
+   "veces": 1
+  },
+  {
+   "arco": 268,
+   "de": "9198778136",
+   "a": "9198778137",
+   "nombre": "San Juan",
+   "largo_m": 8.482,
+   "veces": 1
+  },
+  {
+   "arco": 269,
+   "de": "9198778137",
+   "a": "9198778136",
+   "nombre": "San Juan",
+   "largo_m": 8.482,
+   "veces": 1
+  },
+  {
+   "arco": 270,
+   "de": "9198778137",
+   "a": "9198778135",
+   "nombre": "San Juan",
+   "largo_m": 17.878,
+   "veces": 1
+  },
+  {
+   "arco": 271,
+   "de": "9198778135",
+   "a": "9198778137",
+   "nombre": "San Juan",
+   "largo_m": 17.878,
+   "veces": 1
+  },
+  {
+   "arco": 272,
+   "de": "9198778135",
+   "a": "9198778134",
+   "nombre": "San Juan",
+   "largo_m": 8.176,
+   "veces": 1
+  },
+  {
+   "arco": 273,
+   "de": "9198778134",
+   "a": "9198778135",
+   "nombre": "San Juan",
+   "largo_m": 8.176,
+   "veces": 1
+  },
+  {
+   "arco": 274,
+   "de": "9198778134",
+   "a": "9198778133",
+   "nombre": "San Juan",
+   "largo_m": 2.939,
+   "veces": 1
+  },
+  {
+   "arco": 275,
+   "de": "9198778133",
+   "a": "9198778134",
+   "nombre": "San Juan",
+   "largo_m": 2.939,
+   "veces": 1
+  },
+  {
+   "arco": 279,
+   "de": "2066972779",
+   "a": "275518162",
+   "nombre": "Los Juncos",
+   "largo_m": 32.452,
+   "veces": 1
+  },
+  {
+   "arco": 281,
+   "de": "9198778130",
+   "a": "2066972779",
+   "nombre": "Los Juncos",
+   "largo_m": 3.512,
+   "veces": 1
+  },
+  {
+   "arco": 283,
+   "de": "9198778132",
+   "a": "9198778130",
+   "nombre": "Los Juncos",
+   "largo_m": 3.513,
+   "veces": 1
+  },
+  {
+   "arco": 285,
+   "de": "9198778129",
+   "a": "9198778132",
+   "nombre": "Los Juncos",
+   "largo_m": 4.504,
+   "veces": 1
+  },
+  {
+   "arco": 287,
+   "de": "9198778131",
+   "a": "9198778129",
+   "nombre": "Los Juncos",
+   "largo_m": 4.376,
+   "veces": 1
+  },
+  {
+   "arco": 289,
+   "de": "4399088661",
+   "a": "9198778131",
+   "nombre": "Los Juncos",
+   "largo_m": 24.098,
+   "veces": 1
+  },
+  {
+   "arco": 437,
+   "de": "282133635",
+   "a": "9147027457",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 8.203,
+   "veces": 1
+  },
+  {
+   "arco": 438,
+   "de": "9147027457",
+   "a": "282133635",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 8.203,
+   "veces": 1
+  },
+  {
+   "arco": 439,
+   "de": "9147027457",
+   "a": "1083011946",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 1.356,
+   "veces": 1
+  },
+  {
+   "arco": 440,
+   "de": "1083011946",
+   "a": "9147027457",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 1.356,
+   "veces": 1
+  },
+  {
+   "arco": 444,
+   "de": "9147027462",
+   "a": "282135432",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 32.897,
+   "veces": 1
+  },
+  {
+   "arco": 446,
+   "de": "5598819469",
+   "a": "9147027462",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 27.137,
+   "veces": 1
+  },
+  {
+   "arco": 448,
+   "de": "9147027458",
+   "a": "5598819469",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 2.006,
+   "veces": 1
+  },
+  {
+   "arco": 450,
+   "de": "9147027459",
+   "a": "9147027458",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 2.001,
+   "veces": 1
+  },
+  {
+   "arco": 452,
+   "de": "282133603",
+   "a": "9147027459",
+   "nombre": "Paula Jaraquemada",
+   "largo_m": 1.999,
+   "veces": 1
+  },
+  {
+   "arco": 453,
+   "de": "282133632",
+   "a": "13927715378",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 16.625,
+   "veces": 1
+  },
+  {
+   "arco": 455,
+   "de": "13927715378",
+   "a": "282135499",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 42.989,
+   "veces": 1
+  },
+  {
+   "arco": 457,
+   "de": "282135499",
+   "a": "282133621",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 22.893,
+   "veces": 1
+  },
+  {
+   "arco": 458,
+   "de": "282133621",
+   "a": "282135499",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 22.893,
+   "veces": 1
+  },
+  {
+   "arco": 459,
+   "de": "282133621",
+   "a": "282135480",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 23.965,
+   "veces": 1
+  },
+  {
+   "arco": 460,
+   "de": "282135480",
+   "a": "282133621",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 23.965,
+   "veces": 1
+  },
+  {
+   "arco": 461,
+   "de": "282135480",
+   "a": "282133669",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 44.68,
+   "veces": 1
+  },
+  {
+   "arco": 463,
+   "de": "282133669",
+   "a": "9198785034",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 23.567,
+   "veces": 1
+  },
+  {
+   "arco": 465,
+   "de": "9198785034",
+   "a": "605144544",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 46.703,
+   "veces": 1
+  },
+  {
+   "arco": 467,
+   "de": "605144544",
+   "a": "282135452",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 24.12,
+   "veces": 1
+  },
+  {
+   "arco": 469,
+   "de": "282135452",
+   "a": "282133604",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 45.565,
+   "veces": 1
+  },
+  {
+   "arco": 470,
+   "de": "282133604",
+   "a": "282135452",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 45.565,
+   "veces": 1
+  },
+  {
+   "arco": 471,
+   "de": "282133604",
+   "a": "9068917398",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 27.812,
+   "veces": 1
+  },
+  {
+   "arco": 473,
+   "de": "9068917398",
+   "a": "4401769895",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 42.182,
+   "veces": 1
+  },
+  {
+   "arco": 475,
+   "de": "4401769895",
+   "a": "5598819468",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 6.489,
+   "veces": 1
+  },
+  {
+   "arco": 477,
+   "de": "5598819468",
+   "a": "9147027461",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 2.023,
+   "veces": 1
+  },
+  {
+   "arco": 479,
+   "de": "9147027461",
+   "a": "9147027460",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 2.024,
+   "veces": 1
+  },
+  {
+   "arco": 481,
+   "de": "9147027460",
+   "a": "282133603",
+   "nombre": "Las Siemprevivas",
+   "largo_m": 2.028,
+   "veces": 1
+  },
+  {
+   "arco": 483,
+   "de": "267330999",
+   "a": "1083011944",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 8.082,
+   "veces": 1
+  },
+  {
+   "arco": 485,
+   "de": "1083011944",
+   "a": "6296906185",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 110.683,
+   "veces": 1
+  },
+  {
+   "arco": 487,
+   "de": "6296906185",
+   "a": "282133604",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 5.192,
+   "veces": 1
+  },
+  {
+   "arco": 501,
+   "de": "282133720",
+   "a": "13878828036",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 15.957,
+   "veces": 1
+  },
+  {
+   "arco": 503,
+   "de": "13878828036",
+   "a": "282133721",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 13.244,
+   "veces": 1
+  },
+  {
+   "arco": 505,
+   "de": "282133721",
+   "a": "9156719608",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 6.521,
+   "veces": 1
+  },
+  {
+   "arco": 507,
+   "de": "9156719608",
+   "a": "9156719610",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 6.529,
+   "veces": 1
+  },
+  {
+   "arco": 509,
+   "de": "9156719610",
+   "a": "9156719607",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 6.405,
+   "veces": 1
+  },
+  {
+   "arco": 511,
+   "de": "9156719607",
+   "a": "9156719609",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 6.412,
+   "veces": 1
+  },
+  {
+   "arco": 513,
+   "de": "9156719609",
+   "a": "605144650",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 76.373,
+   "veces": 1
+  },
+  {
+   "arco": 515,
+   "de": "605144650",
+   "a": "9156719606",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 91.329,
+   "veces": 1
+  },
+  {
+   "arco": 517,
+   "de": "9156719606",
+   "a": "9156719603",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.766,
+   "veces": 1
+  },
+  {
+   "arco": 519,
+   "de": "9156719603",
+   "a": "9156719605",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.779,
+   "veces": 1
+  },
+  {
+   "arco": 521,
+   "de": "9156719605",
+   "a": "9156719602",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.624,
+   "veces": 1
+  },
+  {
+   "arco": 523,
+   "de": "9156719602",
+   "a": "9156719604",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.229,
+   "veces": 1
+  },
+  {
+   "arco": 525,
+   "de": "9156719604",
+   "a": "9156719599",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.316,
+   "veces": 1
+  },
+  {
+   "arco": 527,
+   "de": "9156719599",
+   "a": "9156719601",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.325,
+   "veces": 1
+  },
+  {
+   "arco": 529,
+   "de": "9156719601",
+   "a": "9156719598",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.89,
+   "veces": 1
+  },
+  {
+   "arco": 531,
+   "de": "9156719598",
+   "a": "9156719597",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 2.887,
+   "veces": 1
+  },
+  {
+   "arco": 533,
+   "de": "9156719597",
+   "a": "605144559",
+   "nombre": "Pasaje Colbún",
+   "largo_m": 59.32,
+   "veces": 1
+  },
+  {
+   "arco": 535,
+   "de": "282133791",
+   "a": "2071005392",
+   "nombre": "Linares",
+   "largo_m": 65.683,
+   "veces": 1
+  },
+  {
+   "arco": 536,
+   "de": "2071005392",
+   "a": "282133791",
+   "nombre": "Linares",
+   "largo_m": 65.683,
+   "veces": 1
+  },
+  {
+   "arco": 537,
+   "de": "2071005392",
+   "a": "282133754",
+   "nombre": "Linares",
+   "largo_m": 64.711,
+   "veces": 1
+  },
+  {
+   "arco": 538,
+   "de": "282133754",
+   "a": "2071005392",
+   "nombre": "Linares",
+   "largo_m": 64.711,
+   "veces": 1
+  },
+  {
+   "arco": 539,
+   "de": "282133754",
+   "a": "9130899368",
+   "nombre": "Linares",
+   "largo_m": 5.563,
+   "veces": 1
+  },
+  {
+   "arco": 540,
+   "de": "9130899368",
+   "a": "282133754",
+   "nombre": "Linares",
+   "largo_m": 5.563,
+   "veces": 1
+  },
+  {
+   "arco": 541,
+   "de": "9130899368",
+   "a": "9130899370",
+   "nombre": "Linares",
+   "largo_m": 5.552,
+   "veces": 1
+  },
+  {
+   "arco": 542,
+   "de": "9130899370",
+   "a": "9130899368",
+   "nombre": "Linares",
+   "largo_m": 5.552,
+   "veces": 1
+  },
+  {
+   "arco": 543,
+   "de": "9130899370",
+   "a": "9130899367",
+   "nombre": "Linares",
+   "largo_m": 6.195,
+   "veces": 1
+  },
+  {
+   "arco": 544,
+   "de": "9130899367",
+   "a": "9130899370",
+   "nombre": "Linares",
+   "largo_m": 6.195,
+   "veces": 1
+  },
+  {
+   "arco": 545,
+   "de": "9130899367",
+   "a": "9130899369",
+   "nombre": "Linares",
+   "largo_m": 6.206,
+   "veces": 1
+  },
+  {
+   "arco": 546,
+   "de": "9130899369",
+   "a": "9130899367",
+   "nombre": "Linares",
+   "largo_m": 6.206,
+   "veces": 1
+  },
+  {
+   "arco": 547,
+   "de": "9130899369",
+   "a": "9130899366",
+   "nombre": "Linares",
+   "largo_m": 20.846,
+   "veces": 1
+  },
+  {
+   "arco": 548,
+   "de": "9130899366",
+   "a": "9130899369",
+   "nombre": "Linares",
+   "largo_m": 20.846,
+   "veces": 1
+  },
+  {
+   "arco": 549,
+   "de": "9130899366",
+   "a": "9130899363",
+   "nombre": "Linares",
+   "largo_m": 3.948,
+   "veces": 1
+  },
+  {
+   "arco": 550,
+   "de": "9130899363",
+   "a": "9130899366",
+   "nombre": "Linares",
+   "largo_m": 3.948,
+   "veces": 1
+  },
+  {
+   "arco": 551,
+   "de": "9130899363",
+   "a": "9130899365",
+   "nombre": "Linares",
+   "largo_m": 3.939,
+   "veces": 1
+  },
+  {
+   "arco": 552,
+   "de": "9130899365",
+   "a": "9130899363",
+   "nombre": "Linares",
+   "largo_m": 3.939,
+   "veces": 1
+  },
+  {
+   "arco": 553,
+   "de": "9130899365",
+   "a": "9130899362",
+   "nombre": "Linares",
+   "largo_m": 3.942,
+   "veces": 1
+  },
+  {
+   "arco": 554,
+   "de": "9130899362",
+   "a": "9130899365",
+   "nombre": "Linares",
+   "largo_m": 3.942,
+   "veces": 1
+  },
+  {
+   "arco": 555,
+   "de": "9130899362",
+   "a": "9130899364",
+   "nombre": "Linares",
+   "largo_m": 3.947,
+   "veces": 1
+  },
+  {
+   "arco": 556,
+   "de": "9130899364",
+   "a": "9130899362",
+   "nombre": "Linares",
+   "largo_m": 3.947,
+   "veces": 1
+  },
+  {
+   "arco": 557,
+   "de": "9130899364",
+   "a": "2071005379",
+   "nombre": "Linares",
+   "largo_m": 46.301,
+   "veces": 1
+  },
+  {
+   "arco": 558,
+   "de": "2071005379",
+   "a": "9130899364",
+   "nombre": "Linares",
+   "largo_m": 46.301,
+   "veces": 1
+  },
+  {
+   "arco": 559,
+   "de": "2071005379",
+   "a": "282133785",
+   "nombre": "Linares",
+   "largo_m": 46.334,
+   "veces": 1
+  },
+  {
+   "arco": 560,
+   "de": "282133785",
+   "a": "2071005379",
+   "nombre": "Linares",
+   "largo_m": 46.334,
+   "veces": 1
+  },
+  {
+   "arco": 561,
+   "de": "282133785",
+   "a": "13878530659",
+   "nombre": "Linares",
+   "largo_m": 30.226,
+   "veces": 1
+  },
+  {
+   "arco": 563,
+   "de": "13878530659",
+   "a": "9130899361",
+   "nombre": "Linares",
+   "largo_m": 12.57,
+   "veces": 1
+  },
+  {
+   "arco": 565,
+   "de": "9130899361",
+   "a": "9130899358",
+   "nombre": "Linares",
+   "largo_m": 5.119,
+   "veces": 1
+  },
+  {
+   "arco": 567,
+   "de": "9130899358",
+   "a": "9130899360",
+   "nombre": "Linares",
+   "largo_m": 5.114,
+   "veces": 1
+  },
+  {
+   "arco": 569,
+   "de": "9130899360",
+   "a": "9130899357",
+   "nombre": "Linares",
+   "largo_m": 5.143,
+   "veces": 1
+  },
+  {
+   "arco": 571,
+   "de": "9130899357",
+   "a": "9130899359",
+   "nombre": "Linares",
+   "largo_m": 5.133,
+   "veces": 1
+  },
+  {
+   "arco": 573,
+   "de": "9130899359",
+   "a": "13878530658",
+   "nombre": "Linares",
+   "largo_m": 18.968,
+   "veces": 1
+  },
+  {
+   "arco": 575,
+   "de": "13878530658",
+   "a": "282133758",
+   "nombre": "Linares",
+   "largo_m": 15.686,
+   "veces": 1
+  },
+  {
+   "arco": 578,
+   "de": "282133802",
+   "a": "282133785",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 44.216,
+   "veces": 1
+  },
+  {
+   "arco": 580,
+   "de": "2071005377",
+   "a": "282133802",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 39.905,
+   "veces": 1
+  },
+  {
+   "arco": 582,
+   "de": "12765423137",
+   "a": "2071005377",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 33.448,
+   "veces": 1
+  },
+  {
+   "arco": 584,
+   "de": "1083011966",
+   "a": "12765423137",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 3.689,
+   "veces": 1
+  },
+  {
+   "arco": 586,
+   "de": "12765423140",
+   "a": "1083011966",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 5.491,
+   "veces": 1
+  },
+  {
+   "arco": 588,
+   "de": "282133786",
+   "a": "12765423140",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 3.67,
+   "veces": 1
+  },
+  {
+   "arco": 589,
+   "de": "282133801",
+   "a": "282133802",
+   "nombre": "Yerbas Buenas",
+   "largo_m": 85.358,
+   "veces": 1
+  },
+  {
+   "arco": 590,
+   "de": "282133802",
+   "a": "282133801",
+   "nombre": "Yerbas Buenas",
+   "largo_m": 85.358,
+   "veces": 1
+  },
+  {
+   "arco": 669,
+   "de": "282135432",
+   "a": "13900426460",
+   "nombre": "General Sucre",
+   "largo_m": 62.335,
+   "veces": 1
+  },
+  {
+   "arco": 671,
+   "de": "13900426460",
+   "a": "282135431",
+   "nombre": "General Sucre",
+   "largo_m": 37.927,
+   "veces": 1
+  },
+  {
+   "arco": 675,
+   "de": "282135431",
+   "a": "13902952484",
+   "nombre": "Uribe",
+   "largo_m": 40.736,
+   "veces": 1
+  },
+  {
+   "arco": 677,
+   "de": "13902952484",
+   "a": "1083011954",
+   "nombre": "Uribe",
+   "largo_m": 8.279,
+   "veces": 1
+  },
+  {
+   "arco": 679,
+   "de": "1083011954",
+   "a": "282135437",
+   "nombre": "Uribe",
+   "largo_m": 6.709,
+   "veces": 1
+  },
+  {
+   "arco": 681,
+   "de": "282135452",
+   "a": "1083011941",
+   "nombre": "Almirante Grau",
+   "largo_m": 114.388,
+   "veces": 1
+  },
+  {
+   "arco": 683,
+   "de": "1083011941",
+   "a": "282135472",
+   "nombre": "Almirante Grau",
+   "largo_m": 8.575,
+   "veces": 1
+  },
+  {
+   "arco": 688,
+   "de": "1564470071",
+   "a": "282135480",
+   "nombre": "Camilo Henríquez",
+   "largo_m": 114.38,
+   "veces": 1
+  },
+  {
+   "arco": 690,
+   "de": "282135489",
+   "a": "1564470071",
+   "nombre": "Camilo Henríquez",
+   "largo_m": 7.488,
+   "veces": 1
+  },
+  {
+   "arco": 691,
+   "de": "282135499",
+   "a": "1083011934",
+   "nombre": "Javiera Carrera",
+   "largo_m": 110.971,
+   "veces": 1
+  },
+  {
+   "arco": 693,
+   "de": "1083011934",
+   "a": "282135495",
+   "nombre": "Javiera Carrera",
+   "largo_m": 10.526,
+   "veces": 1
+  },
+  {
+   "arco": 704,
+   "de": "267331001",
+   "a": "13122957537",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 11.692,
+   "veces": 2
+  },
+  {
+   "arco": 705,
+   "de": "13122957537",
+   "a": "12765423138",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 106.565,
+   "veces": 2
+  },
+  {
+   "arco": 706,
+   "de": "12765423138",
+   "a": "282133786",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 7.669,
+   "veces": 2
+  },
+  {
+   "arco": 707,
+   "de": "275517645",
+   "a": "9198785039",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 6.856,
+   "veces": 1
+  },
+  {
+   "arco": 708,
+   "de": "9198785039",
+   "a": "275517806",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 24.911,
+   "veces": 1
+  },
+  {
+   "arco": 709,
+   "de": "275517806",
+   "a": "275517812",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 53.649,
+   "veces": 1
+  },
+  {
+   "arco": 710,
+   "de": "275517812",
+   "a": "9198785029",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 48.506,
+   "veces": 1
+  },
+  {
+   "arco": 711,
+   "de": "9198785029",
+   "a": "275517731",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 11.039,
+   "veces": 1
+  },
+  {
+   "arco": 712,
+   "de": "275517731",
+   "a": "13927715401",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 8.594,
+   "veces": 1
+  },
+  {
+   "arco": 713,
+   "de": "13927715401",
+   "a": "275517715",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 54.466,
+   "veces": 1
+  },
+  {
+   "arco": 714,
+   "de": "275517715",
+   "a": "13900426457",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 49.636,
+   "veces": 1
+  },
+  {
+   "arco": 715,
+   "de": "13900426457",
+   "a": "267806340",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 29.282,
+   "veces": 1
+  },
+  {
+   "arco": 716,
+   "de": "267806340",
+   "a": "13878828029",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 118.936,
+   "veces": 1
+  },
+  {
+   "arco": 717,
+   "de": "13878828029",
+   "a": "275517870",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 9.535,
+   "veces": 1
+  },
+  {
+   "arco": 718,
+   "de": "275517870",
+   "a": "9068917409",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 39.612,
+   "veces": 1
+  },
+  {
+   "arco": 719,
+   "de": "9068917409",
+   "a": "275517882",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 9.491,
+   "veces": 1
+  },
+  {
+   "arco": 720,
+   "de": "275517882",
+   "a": "282133787",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 34.689,
+   "veces": 1
+  },
+  {
+   "arco": 721,
+   "de": "282133787",
+   "a": "13122957541",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 110.143,
+   "veces": 1
+  },
+  {
+   "arco": 722,
+   "de": "13122957541",
+   "a": "6122216492",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 3.992,
+   "veces": 1
+  },
+  {
+   "arco": 723,
+   "de": "6122216492",
+   "a": "13122957538",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 4.806,
+   "veces": 1
+  },
+  {
+   "arco": 724,
+   "de": "13122957538",
+   "a": "13122957542",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 3.97,
+   "veces": 1
+  },
+  {
+   "arco": 725,
+   "de": "13122957542",
+   "a": "267332685",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 3.648,
+   "veces": 1
+  },
+  {
+   "arco": 726,
+   "de": "282133632",
+   "a": "282133728",
+   "nombre": "San Francisco",
+   "largo_m": 44.22,
+   "veces": 1
+  },
+  {
+   "arco": 727,
+   "de": "282133728",
+   "a": "282133632",
+   "nombre": "San Francisco",
+   "largo_m": 44.22,
+   "veces": 1
+  },
+  {
+   "arco": 728,
+   "de": "282133728",
+   "a": "275518868",
+   "nombre": "San Francisco",
+   "largo_m": 6.315,
+   "veces": 1
+  },
+  {
+   "arco": 730,
+   "de": "275518868",
+   "a": "275518840",
+   "nombre": "San Francisco",
+   "largo_m": 39.823,
+   "veces": 1
+  },
+  {
+   "arco": 732,
+   "de": "275518840",
+   "a": "275518864",
+   "nombre": "San Francisco",
+   "largo_m": 18.172,
+   "veces": 1
+  },
+  {
+   "arco": 734,
+   "de": "275518864",
+   "a": "282133678",
+   "nombre": "San Francisco",
+   "largo_m": 52.452,
+   "veces": 1
+  },
+  {
+   "arco": 736,
+   "de": "282133678",
+   "a": "275515450",
+   "nombre": "San Francisco",
+   "largo_m": 7.57,
+   "veces": 1
+  },
+  {
+   "arco": 738,
+   "de": "275515450",
+   "a": "5184893819",
+   "nombre": "San Francisco",
+   "largo_m": 55.521,
+   "veces": 1
+  },
+  {
+   "arco": 740,
+   "de": "5184893819",
+   "a": "370740689",
+   "nombre": "San Francisco",
+   "largo_m": 11.411,
+   "veces": 1
+  },
+  {
+   "arco": 742,
+   "de": "282133635",
+   "a": "275517732",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 47.468,
+   "veces": 2
+  },
+  {
+   "arco": 743,
+   "de": "275517732",
+   "a": "9198785032",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 6.445,
+   "veces": 2
+  },
+  {
+   "arco": 744,
+   "de": "9198785032",
+   "a": "267330999",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 32.776,
+   "veces": 2
+  },
+  {
+   "arco": 745,
+   "de": "267330999",
+   "a": "275517818",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 19.997,
+   "veces": 1
+  },
+  {
+   "arco": 746,
+   "de": "275517818",
+   "a": "9147027455",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 1.946,
+   "veces": 1
+  },
+  {
+   "arco": 747,
+   "de": "9147027455",
+   "a": "282135472",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 22.264,
+   "veces": 1
+  },
+  {
+   "arco": 748,
+   "de": "282135472",
+   "a": "275517809",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 29.228,
+   "veces": 2
+  },
+  {
+   "arco": 749,
+   "de": "275517809",
+   "a": "282135478",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 18.594,
+   "veces": 2
+  },
+  {
+   "arco": 750,
+   "de": "282135478",
+   "a": "9147027456",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 31.693,
+   "veces": 2
+  },
+  {
+   "arco": 751,
+   "de": "9147027456",
+   "a": "275517753",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 4.554,
+   "veces": 2
+  },
+  {
+   "arco": 752,
+   "de": "275517753",
+   "a": "1564470069",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 9.164,
+   "veces": 1
+  },
+  {
+   "arco": 753,
+   "de": "1564470069",
+   "a": "282135489",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 45.887,
+   "veces": 2
+  },
+  {
+   "arco": 754,
+   "de": "282135489",
+   "a": "275517802",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 16.858,
+   "veces": 1
+  },
+  {
+   "arco": 755,
+   "de": "275517802",
+   "a": "282135495",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 28.83,
+   "veces": 1
+  },
+  {
+   "arco": 756,
+   "de": "282135495",
+   "a": "13927715379",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 37.85,
+   "veces": 2
+  },
+  {
+   "arco": 757,
+   "de": "13927715379",
+   "a": "13593893416",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 6.246,
+   "veces": 2
+  },
+  {
+   "arco": 758,
+   "de": "13593893416",
+   "a": "13927088985",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 1.923,
+   "veces": 2
+  },
+  {
+   "arco": 759,
+   "de": "13927088985",
+   "a": "269845064",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 8.556,
+   "veces": 2
+  },
+  {
+   "arco": 760,
+   "de": "605144559",
+   "a": "4775832967",
+   "nombre": "Los Plátanos",
+   "largo_m": 54.054,
+   "veces": 1
+  },
+  {
+   "arco": 762,
+   "de": "4775832967",
+   "a": "9156719594",
+   "nombre": "Los Plátanos",
+   "largo_m": 6.047,
+   "veces": 1
+  },
+  {
+   "arco": 764,
+   "de": "9156719594",
+   "a": "9156719596",
+   "nombre": "Los Plátanos",
+   "largo_m": 6.06,
+   "veces": 1
+  },
+  {
+   "arco": 766,
+   "de": "9156719596",
+   "a": "9156719593",
+   "nombre": "Los Plátanos",
+   "largo_m": 5.609,
+   "veces": 1
+  },
+  {
+   "arco": 768,
+   "de": "9156719593",
+   "a": "9156719595",
+   "nombre": "Los Plátanos",
+   "largo_m": 5.613,
+   "veces": 1
+  },
+  {
+   "arco": 770,
+   "de": "9156719595",
+   "a": "9156719590",
+   "nombre": "Los Plátanos",
+   "largo_m": 2.912,
+   "veces": 1
+  },
+  {
+   "arco": 772,
+   "de": "9156719590",
+   "a": "9156719592",
+   "nombre": "Los Plátanos",
+   "largo_m": 2.917,
+   "veces": 1
+  },
+  {
+   "arco": 774,
+   "de": "9156719592",
+   "a": "9156719589",
+   "nombre": "Los Plátanos",
+   "largo_m": 3.384,
+   "veces": 1
+  },
+  {
+   "arco": 776,
+   "de": "9156719589",
+   "a": "9156719591",
+   "nombre": "Los Plátanos",
+   "largo_m": 3.383,
+   "veces": 1
+  },
+  {
+   "arco": 778,
+   "de": "9156719591",
+   "a": "2071005402",
+   "nombre": "Los Plátanos",
+   "largo_m": 18.848,
+   "veces": 1
+  },
+  {
+   "arco": 790,
+   "de": "2067982338",
+   "a": "2067982331",
+   "nombre": "Pasaje John Fitzgerald Kennedy",
+   "largo_m": 157.376,
+   "veces": 1
+  },
+  {
+   "arco": 796,
+   "de": "2071005372",
+   "a": "9208389630",
+   "nombre": "Capilla Palacios",
+   "largo_m": 59.757,
+   "veces": 1
+  },
+  {
+   "arco": 797,
+   "de": "9208389630",
+   "a": "2071005372",
+   "nombre": "Capilla Palacios",
+   "largo_m": 59.757,
+   "veces": 1
+  },
+  {
+   "arco": 798,
+   "de": "9208389630",
+   "a": "2071005377",
+   "nombre": "Capilla Palacios",
+   "largo_m": 5.861,
+   "veces": 1
+  },
+  {
+   "arco": 799,
+   "de": "2071005377",
+   "a": "9208389630",
+   "nombre": "Capilla Palacios",
+   "largo_m": 5.861,
+   "veces": 1
+  },
+  {
+   "arco": 800,
+   "de": "2071005377",
+   "a": "9208389629",
+   "nombre": "Capilla Palacios",
+   "largo_m": 7.092,
+   "veces": 1
+  },
+  {
+   "arco": 801,
+   "de": "9208389629",
+   "a": "2071005377",
+   "nombre": "Capilla Palacios",
+   "largo_m": 7.092,
+   "veces": 1
+  },
+  {
+   "arco": 830,
+   "de": "605144562",
+   "a": "1083011957",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 5.205,
+   "veces": 1
+  },
+  {
+   "arco": 831,
+   "de": "1083011957",
+   "a": "605144562",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 5.205,
+   "veces": 1
+  },
+  {
+   "arco": 832,
+   "de": "1083011957",
+   "a": "13902952485",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 8.635,
+   "veces": 1
+  },
+  {
+   "arco": 833,
+   "de": "13902952485",
+   "a": "1083011957",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 8.635,
+   "veces": 1
+  },
+  {
+   "arco": 834,
+   "de": "13902952485",
+   "a": "12521452127",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 2.438,
+   "veces": 1
+  },
+  {
+   "arco": 835,
+   "de": "12521452127",
+   "a": "13902952485",
+   "nombre": "Pasaje Las Torres",
+   "largo_m": 2.438,
+   "veces": 1
+  },
+  {
+   "arco": 836,
+   "de": "605144658",
+   "a": "1083011961",
+   "nombre": "Pasaje Lo Prado",
+   "largo_m": 6.204,
+   "veces": 1
+  },
+  {
+   "arco": 837,
+   "de": "1083011961",
+   "a": "605144658",
+   "nombre": "Pasaje Lo Prado",
+   "largo_m": 6.204,
+   "veces": 1
+  },
+  {
+   "arco": 838,
+   "de": "1083011961",
+   "a": "13902952486",
+   "nombre": "Pasaje Lo Prado",
+   "largo_m": 6.872,
+   "veces": 1
+  },
+  {
+   "arco": 839,
+   "de": "13902952486",
+   "a": "1083011961",
+   "nombre": "Pasaje Lo Prado",
+   "largo_m": 6.872,
+   "veces": 1
+  },
+  {
+   "arco": 976,
+   "de": "267331001",
+   "a": "267332685",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 13.352,
+   "veces": 1
+  },
+  {
+   "arco": 977,
+   "de": "267332685",
+   "a": "267331001",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 13.352,
+   "veces": 1
+  },
+  {
+   "arco": 978,
+   "de": "267332685",
+   "a": "13122957536",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 9.785,
+   "veces": 1
+  },
+  {
+   "arco": 979,
+   "de": "13122957536",
+   "a": "267332685",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 9.785,
+   "veces": 1
+  },
+  {
+   "arco": 980,
+   "de": "13122957536",
+   "a": "13122957539",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 2.556,
+   "veces": 1
+  },
+  {
+   "arco": 981,
+   "de": "13122957539",
+   "a": "13122957536",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 2.556,
+   "veces": 1
+  },
+  {
+   "arco": 1060,
+   "de": "267332685",
+   "a": "6097064589",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 8.526,
+   "veces": 1
+  },
+  {
+   "arco": 1061,
+   "de": "6097064589",
+   "a": "13122957534",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 4.392,
+   "veces": 1
+  },
+  {
+   "arco": 1062,
+   "de": "13122957534",
+   "a": "2071005370",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 4.847,
+   "veces": 1
+  },
+  {
+   "arco": 1063,
+   "de": "2071005370",
+   "a": "6097064588",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 12.081,
+   "veces": 1
+  },
+  {
+   "arco": 1064,
+   "de": "6097064588",
+   "a": "2071005366",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 11.468,
+   "veces": 1
+  },
+  {
+   "arco": 1065,
+   "de": "2071005366",
+   "a": "13122957540",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 28.464,
+   "veces": 1
+  },
+  {
+   "arco": 1066,
+   "de": "13122957540",
+   "a": "13122957535",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 3.703,
+   "veces": 1
+  },
+  {
+   "arco": 1067,
+   "de": "13122957535",
+   "a": "267331001",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 7.393,
+   "veces": 1
+  },
+  {
+   "arco": 1094,
+   "de": "275518195",
+   "a": "4399088661",
+   "nombre": "Los Juncos",
+   "largo_m": 58.813,
+   "veces": 1
+  },
+  {
+   "arco": 1146,
+   "de": "275517645",
+   "a": "9198785038",
+   "nombre": "Del Consistorial",
+   "largo_m": 7.517,
+   "veces": 1
+  },
+  {
+   "arco": 1147,
+   "de": "9198785038",
+   "a": "9198785036",
+   "nombre": "Del Consistorial",
+   "largo_m": 36.744,
+   "veces": 1
+  },
+  {
+   "arco": 1148,
+   "de": "9198785036",
+   "a": "9198785035",
+   "nombre": "Del Consistorial",
+   "largo_m": 13.155,
+   "veces": 1
+  },
+  {
+   "arco": 1149,
+   "de": "9198785035",
+   "a": "4398210503",
+   "nombre": "Del Consistorial",
+   "largo_m": 10.629,
+   "veces": 1
+  },
+  {
+   "arco": 1150,
+   "de": "4398210503",
+   "a": "275516122",
+   "nombre": "Del Consistorial",
+   "largo_m": 105.419,
+   "veces": 1
+  },
+  {
+   "arco": 1151,
+   "de": "282133786",
+   "a": "9068917413",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 28.658,
+   "veces": 1
+  },
+  {
+   "arco": 1152,
+   "de": "9068917413",
+   "a": "9068917414",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 29.033,
+   "veces": 1
+  },
+  {
+   "arco": 1153,
+   "de": "9068917414",
+   "a": "9068917412",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 24.382,
+   "veces": 1
+  },
+  {
+   "arco": 1154,
+   "de": "9068917412",
+   "a": "605144658",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 23.535,
+   "veces": 1
+  },
+  {
+   "arco": 1155,
+   "de": "605144658",
+   "a": "605144562",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 41.906,
+   "veces": 1
+  },
+  {
+   "arco": 1156,
+   "de": "605144562",
+   "a": "282135437",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 61.173,
+   "veces": 1
+  },
+  {
+   "arco": 1157,
+   "de": "282135437",
+   "a": "13900426458",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 33.35,
+   "veces": 2
+  },
+  {
+   "arco": 1158,
+   "de": "13900426458",
+   "a": "13900426454",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 30.553,
+   "veces": 2
+  },
+  {
+   "arco": 1159,
+   "de": "13900426454",
+   "a": "275517716",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 23.512,
+   "veces": 2
+  },
+  {
+   "arco": 1160,
+   "de": "275517716",
+   "a": "282133635",
+   "nombre": "Avenida Las Torres",
+   "largo_m": 12.027,
+   "veces": 2
+  },
+  {
+   "arco": 1161,
+   "de": "282133786",
+   "a": "9068917410",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 7.219,
+   "veces": 1
+  },
+  {
+   "arco": 1162,
+   "de": "9068917410",
+   "a": "282133786",
+   "nombre": "Termas de Panimávida",
+   "largo_m": 7.219,
+   "veces": 1
+  },
+  {
+   "arco": 1180,
+   "de": "13927715377",
+   "a": "282133728",
+   "nombre": "Los Plátanos",
+   "largo_m": 16.526,
+   "veces": 1
+  },
+  {
+   "arco": 1182,
+   "de": "282133727",
+   "a": "13927715377",
+   "nombre": "Los Plátanos",
+   "largo_m": 67.906,
+   "veces": 1
+  },
+  {
+   "arco": 1184,
+   "de": "4504379876",
+   "a": "282133727",
+   "nombre": "Los Plátanos",
+   "largo_m": 68.879,
+   "veces": 1
+  },
+  {
+   "arco": 1186,
+   "de": "605144545",
+   "a": "4504379876",
+   "nombre": "Los Plátanos",
+   "largo_m": 70.161,
+   "veces": 1
+  },
+  {
+   "arco": 1188,
+   "de": "13927691195",
+   "a": "605144545",
+   "nombre": "Los Plátanos",
+   "largo_m": 28.299,
+   "veces": 1
+  },
+  {
+   "arco": 1190,
+   "de": "282133726",
+   "a": "13927691195",
+   "nombre": "Los Plátanos",
+   "largo_m": 41.42,
+   "veces": 1
+  },
+  {
+   "arco": 1192,
+   "de": "2071005402",
+   "a": "282133726",
+   "nombre": "Los Plátanos",
+   "largo_m": 69.896,
+   "veces": 1
+  },
+  {
+   "arco": 1274,
+   "de": "5184893818",
+   "a": "13122957512",
+   "nombre": "San Francisco",
+   "largo_m": 3.145,
+   "veces": 1
+  },
+  {
+   "arco": 1275,
+   "de": "13122957512",
+   "a": "7990626752",
+   "nombre": "San Francisco",
+   "largo_m": 3.147,
+   "veces": 1
+  },
+  {
+   "arco": 1276,
+   "de": "7990626752",
+   "a": "13122957511",
+   "nombre": "San Francisco",
+   "largo_m": 3.765,
+   "veces": 1
+  },
+  {
+   "arco": 1277,
+   "de": "13122957511",
+   "a": "370740689",
+   "nombre": "San Francisco",
+   "largo_m": 3.771,
+   "veces": 1
+  },
+  {
+   "arco": 1284,
+   "de": "7990626753",
+   "a": "370740689",
+   "nombre": "Jorge Washington",
+   "largo_m": 5.572,
+   "veces": 1
+  },
+  {
+   "arco": 1285,
+   "de": "370740689",
+   "a": "7990626753",
+   "nombre": "Jorge Washington",
+   "largo_m": 5.572,
+   "veces": 1
+  },
+  {
+   "arco": 1286,
+   "de": "370740689",
+   "a": "13122957510",
+   "nombre": "San Francisco",
+   "largo_m": 2.902,
+   "veces": 1
+  },
+  {
+   "arco": 1287,
+   "de": "13122957510",
+   "a": "7990626751",
+   "nombre": "San Francisco",
+   "largo_m": 2.903,
+   "veces": 1
+  },
+  {
+   "arco": 1288,
+   "de": "7990626751",
+   "a": "13122957509",
+   "nombre": "San Francisco",
+   "largo_m": 3.973,
+   "veces": 1
+  },
+  {
+   "arco": 1289,
+   "de": "13122957509",
+   "a": "5184893817",
+   "nombre": "San Francisco",
+   "largo_m": 3.969,
+   "veces": 1
+  },
+  {
+   "arco": 1290,
+   "de": "5184893817",
+   "a": "2067982338",
+   "nombre": "San Francisco",
+   "largo_m": 12.576,
+   "veces": 1
+  },
+  {
+   "arco": 1300,
+   "de": "13122957513",
+   "a": "282133730",
+   "nombre": "Jorge Washington",
+   "largo_m": 142.606,
+   "veces": 1
+  },
+  {
+   "arco": 1302,
+   "de": "13122957514",
+   "a": "13122957513",
+   "nombre": "Jorge Washington",
+   "largo_m": 5.727,
+   "veces": 1
+  },
+  {
+   "arco": 1304,
+   "de": "4775856192",
+   "a": "13122957514",
+   "nombre": "Jorge Washington",
+   "largo_m": 5.049,
+   "veces": 1
+  },
+  {
+   "arco": 1306,
+   "de": "370740689",
+   "a": "4775856192",
+   "nombre": "Jorge Washington",
+   "largo_m": 9.562,
+   "veces": 1
+  },
+  {
+   "arco": 1329,
+   "de": "2067982331",
+   "a": "13902716547",
+   "nombre": "Padre Hurtado",
+   "largo_m": 20.531,
+   "veces": 1
+  },
+  {
+   "arco": 1331,
+   "de": "13902716547",
+   "a": "13902952488",
+   "nombre": "Padre Hurtado",
+   "largo_m": 2.806,
+   "veces": 1
+  },
+  {
+   "arco": 1333,
+   "de": "13902952488",
+   "a": "282133730",
+   "nombre": "Padre Hurtado",
+   "largo_m": 6.605,
+   "veces": 1
+  },
+  {
+   "arco": 1335,
+   "de": "282133730",
+   "a": "13902716546",
+   "nombre": "Padre Hurtado",
+   "largo_m": 8.398,
+   "veces": 1
+  },
+  {
+   "arco": 1337,
+   "de": "13902716546",
+   "a": "2071005419",
+   "nombre": "Padre Hurtado",
+   "largo_m": 39.474,
+   "veces": 1
+  },
+  {
+   "arco": 1339,
+   "de": "2071005419",
+   "a": "13902716548",
+   "nombre": "Padre Hurtado",
+   "largo_m": 7.562,
+   "veces": 1
+  },
+  {
+   "arco": 1341,
+   "de": "13902716548",
+   "a": "282133677",
+   "nombre": "Padre Hurtado",
+   "largo_m": 13.722,
+   "veces": 1
+  },
+  {
+   "arco": 1343,
+   "de": "282133677",
+   "a": "2071005423",
+   "nombre": "Padre Hurtado",
+   "largo_m": 20.81,
+   "veces": 1
+  },
+  {
+   "arco": 1345,
+   "de": "2071005423",
+   "a": "282133668",
+   "nombre": "Padre Hurtado",
+   "largo_m": 49.526,
+   "veces": 1
+  },
+  {
+   "arco": 1347,
+   "de": "282133668",
+   "a": "4504379876",
+   "nombre": "Padre Hurtado",
+   "largo_m": 45.587,
+   "veces": 1
+  },
+  {
+   "arco": 1349,
+   "de": "4504379876",
+   "a": "282133669",
+   "nombre": "Padre Hurtado",
+   "largo_m": 45.289,
+   "veces": 1
+  },
+  {
+   "arco": 1351,
+   "de": "282133669",
+   "a": "2071005422",
+   "nombre": "Padre Hurtado",
+   "largo_m": 26.189,
+   "veces": 1
+  },
+  {
+   "arco": 1353,
+   "de": "2071005422",
+   "a": "2313017336",
+   "nombre": "Padre Hurtado",
+   "largo_m": 88.442,
+   "veces": 1
+  },
+  {
+   "arco": 1355,
+   "de": "2313017336",
+   "a": "1564470069",
+   "nombre": "Padre Hurtado",
+   "largo_m": 7.59,
+   "veces": 1
+  },
+  {
+   "arco": 1363,
+   "de": "6093219269",
+   "a": "8164815280",
+   "nombre": "",
+   "largo_m": 19.946,
+   "veces": 1
+  },
+  {
+   "arco": 1364,
+   "de": "8164815280",
+   "a": "6093219269",
+   "nombre": "",
+   "largo_m": 19.946,
+   "veces": 1
+  },
+  {
+   "arco": 1365,
+   "de": "8164815280",
+   "a": "275517732",
+   "nombre": "",
+   "largo_m": 8.771,
+   "veces": 1
+  },
+  {
+   "arco": 1366,
+   "de": "275517732",
+   "a": "8164815280",
+   "nombre": "",
+   "largo_m": 8.771,
+   "veces": 1
+  },
+  {
+   "arco": 1379,
+   "de": "282133730",
+   "a": "13900426474",
+   "nombre": "Jorge Washington",
+   "largo_m": 124.321,
+   "veces": 1
+  },
+  {
+   "arco": 1381,
+   "de": "13900426474",
+   "a": "282133505",
+   "nombre": "Jorge Washington",
+   "largo_m": 7.882,
+   "veces": 1
+  },
+  {
+   "arco": 1391,
+   "de": "275516560",
+   "a": "275518136",
+   "nombre": "San Francisco",
+   "largo_m": 15.648,
+   "veces": 1
+  },
+  {
+   "arco": 1392,
+   "de": "275518136",
+   "a": "275516560",
+   "nombre": "San Francisco",
+   "largo_m": 15.648,
+   "veces": 1
+  },
+  {
+   "arco": 1393,
+   "de": "275518136",
+   "a": "9198778166",
+   "nombre": "San Francisco",
+   "largo_m": 7.845,
+   "veces": 1
+  },
+  {
+   "arco": 1395,
+   "de": "9198778166",
+   "a": "9198778168",
+   "nombre": "San Francisco",
+   "largo_m": 7.842,
+   "veces": 1
+  },
+  {
+   "arco": 1397,
+   "de": "9198778168",
+   "a": "9198778165",
+   "nombre": "San Francisco",
+   "largo_m": 7.771,
+   "veces": 1
+  },
+  {
+   "arco": 1399,
+   "de": "9198778165",
+   "a": "9198778167",
+   "nombre": "San Francisco",
+   "largo_m": 7.764,
+   "veces": 1
+  },
+  {
+   "arco": 1401,
+   "de": "9198778167",
+   "a": "275516464",
+   "nombre": "San Francisco",
+   "largo_m": 44.629,
+   "veces": 1
+  },
+  {
+   "arco": 1403,
+   "de": "275516464",
+   "a": "275518195",
+   "nombre": "San Francisco",
+   "largo_m": 10.427,
+   "veces": 1
+  },
+  {
+   "arco": 1405,
+   "de": "275518195",
+   "a": "9198778164",
+   "nombre": "San Francisco",
+   "largo_m": 30.681,
+   "veces": 1
+  },
+  {
+   "arco": 1406,
+   "de": "9198778164",
+   "a": "275518195",
+   "nombre": "San Francisco",
+   "largo_m": 30.681,
+   "veces": 1
+  },
+  {
+   "arco": 1407,
+   "de": "9198778164",
+   "a": "9198778162",
+   "nombre": "San Francisco",
+   "largo_m": 7.948,
+   "veces": 1
+  },
+  {
+   "arco": 1408,
+   "de": "9198778162",
+   "a": "9198778164",
+   "nombre": "San Francisco",
+   "largo_m": 7.948,
+   "veces": 1
+  },
+  {
+   "arco": 1409,
+   "de": "9198778162",
+   "a": "9198778163",
+   "nombre": "San Francisco",
+   "largo_m": 7.941,
+   "veces": 1
+  },
+  {
+   "arco": 1410,
+   "de": "9198778163",
+   "a": "9198778162",
+   "nombre": "San Francisco",
+   "largo_m": 7.941,
+   "veces": 1
+  },
+  {
+   "arco": 1411,
+   "de": "9198778163",
+   "a": "275515466",
+   "nombre": "San Francisco",
+   "largo_m": 12.57,
+   "veces": 1
+  },
+  {
+   "arco": 1412,
+   "de": "275515466",
+   "a": "9198778163",
+   "nombre": "San Francisco",
+   "largo_m": 12.57,
+   "veces": 1
+  },
+  {
+   "arco": 1414,
+   "de": "13593893414",
+   "a": "275515466",
+   "nombre": "San Francisco",
+   "largo_m": 11.354,
+   "veces": 1
+  },
+  {
+   "arco": 1416,
+   "de": "13593893418",
+   "a": "13593893414",
+   "nombre": "San Francisco",
+   "largo_m": 36.832,
+   "veces": 1
+  },
+  {
+   "arco": 1418,
+   "de": "13927088984",
+   "a": "13593893418",
+   "nombre": "San Francisco",
+   "largo_m": 4.971,
+   "veces": 1
+  },
+  {
+   "arco": 1420,
+   "de": "269845064",
+   "a": "13927088984",
+   "nombre": "San Francisco",
+   "largo_m": 8.121,
+   "veces": 1
+  },
+  {
+   "arco": 1437,
+   "de": "275518167",
+   "a": "275517749",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 40.124,
+   "veces": 1
+  },
+  {
+   "arco": 1438,
+   "de": "275517749",
+   "a": "9198785040",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 11.9,
+   "veces": 2
+  },
+  {
+   "arco": 1439,
+   "de": "9198785040",
+   "a": "275517645",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 12.091,
+   "veces": 2
+  },
+  {
+   "arco": 1440,
+   "de": "275515466",
+   "a": "9156550956",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 8.07,
+   "veces": 1
+  },
+  {
+   "arco": 1441,
+   "de": "9156550956",
+   "a": "275515467",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 76.2,
+   "veces": 1
+  },
+  {
+   "arco": 1442,
+   "de": "275515467",
+   "a": "275518167",
+   "nombre": "Cardenal Raúl Silva Henríquez",
+   "largo_m": 29.917,
+   "veces": 1
+  },
+  {
+   "arco": 1467,
+   "de": "5197339184",
+   "a": "275515425",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 12.237,
+   "veces": 1
+  },
+  {
+   "arco": 1468,
+   "de": "275515425",
+   "a": "5197339184",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 12.237,
+   "veces": 1
+  },
+  {
+   "arco": 1469,
+   "de": "275515425",
+   "a": "5197339183",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 10.165,
+   "veces": 1
+  },
+  {
+   "arco": 1471,
+   "de": "5197339183",
+   "a": "282129355",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 20.238,
+   "veces": 1
+  },
+  {
+   "arco": 1473,
+   "de": "282129355",
+   "a": "7999466707",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 14.032,
+   "veces": 1
+  },
+  {
+   "arco": 1475,
+   "de": "7999466707",
+   "a": "6296899900",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 12.394,
+   "veces": 1
+  },
+  {
+   "arco": 1477,
+   "de": "6296899900",
+   "a": "267332689",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 11.097,
+   "veces": 1
+  },
+  {
+   "arco": 1479,
+   "de": "267332689",
+   "a": "282129408",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 9.607,
+   "veces": 1
+  },
+  {
+   "arco": 1481,
+   "de": "282129408",
+   "a": "6296899902",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 7.304,
+   "veces": 1
+  },
+  {
+   "arco": 1483,
+   "de": "6296899902",
+   "a": "6296899901",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 8.161,
+   "veces": 1
+  },
+  {
+   "arco": 1485,
+   "de": "6296899901",
+   "a": "6296899899",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 7.844,
+   "veces": 1
+  },
+  {
+   "arco": 1487,
+   "de": "6296899899",
+   "a": "13448893484",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 18.557,
+   "veces": 1
+  },
+  {
+   "arco": 1489,
+   "de": "13448893484",
+   "a": "13448893482",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 6.974,
+   "veces": 1
+  },
+  {
+   "arco": 1491,
+   "de": "13448893482",
+   "a": "275518832",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 6.906,
+   "veces": 1
+  },
+  {
+   "arco": 1493,
+   "de": "275518832",
+   "a": "13448893481",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 7.38,
+   "veces": 1
+  },
+  {
+   "arco": 1495,
+   "de": "13448893481",
+   "a": "13448893483",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 6.668,
+   "veces": 1
+  },
+  {
+   "arco": 1497,
+   "de": "13448893483",
+   "a": "282133720",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 28.463,
+   "veces": 1
+  },
+  {
+   "arco": 1499,
+   "de": "282133720",
+   "a": "282129394",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 16.401,
+   "veces": 1
+  },
+  {
+   "arco": 1500,
+   "de": "282129394",
+   "a": "282133720",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 16.401,
+   "veces": 1
+  },
+  {
+   "arco": 1501,
+   "de": "282129394",
+   "a": "282133758",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 24.974,
+   "veces": 1
+  },
+  {
+   "arco": 1502,
+   "de": "282133758",
+   "a": "282129394",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 24.974,
+   "veces": 1
+  },
+  {
+   "arco": 1503,
+   "de": "282133758",
+   "a": "282129373",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 30.773,
+   "veces": 1
+  },
+  {
+   "arco": 1505,
+   "de": "282129373",
+   "a": "6296899897",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 15.843,
+   "veces": 1
+  },
+  {
+   "arco": 1507,
+   "de": "6296899897",
+   "a": "6296899898",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 17.626,
+   "veces": 1
+  },
+  {
+   "arco": 1509,
+   "de": "6296899898",
+   "a": "267332686",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 21.989,
+   "veces": 1
+  },
+  {
+   "arco": 1511,
+   "de": "267332686",
+   "a": "6296899896",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 18.946,
+   "veces": 1
+  },
+  {
+   "arco": 1513,
+   "de": "6296899896",
+   "a": "6296899895",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 22.474,
+   "veces": 1
+  },
+  {
+   "arco": 1515,
+   "de": "6296899895",
+   "a": "10738359280",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 12.991,
+   "veces": 1
+  },
+  {
+   "arco": 1517,
+   "de": "10738359280",
+   "a": "1083011969",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 4.667,
+   "veces": 1
+  },
+  {
+   "arco": 1519,
+   "de": "1083011969",
+   "a": "267331001",
+   "nombre": "Avenida José Joaquín Pérez",
+   "largo_m": 9.466,
+   "veces": 1
+  },
+  {
+   "arco": 1534,
+   "de": "282135450",
+   "a": "13902716507",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 19.009,
+   "veces": 1
+  },
+  {
+   "arco": 1535,
+   "de": "13902716507",
+   "a": "282135450",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 19.009,
+   "veces": 1
+  },
+  {
+   "arco": 1536,
+   "de": "13902716507",
+   "a": "282135399",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 27.129,
+   "veces": 1
+  },
+  {
+   "arco": 1537,
+   "de": "282135399",
+   "a": "13902716507",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 27.129,
+   "veces": 1
+  },
+  {
+   "arco": 1538,
+   "de": "282135399",
+   "a": "13902716544",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 35.611,
+   "veces": 1
+  },
+  {
+   "arco": 1539,
+   "de": "13902716544",
+   "a": "282135399",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 35.611,
+   "veces": 1
+  },
+  {
+   "arco": 1540,
+   "de": "13902716544",
+   "a": "282133505",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 9.151,
+   "veces": 1
+  },
+  {
+   "arco": 1541,
+   "de": "282133505",
+   "a": "13902716544",
+   "nombre": "Tomas Alba Edison",
+   "largo_m": 9.151,
+   "veces": 1
+  },
+  {
+   "arco": 1568,
+   "de": "269845064",
+   "a": "1083012201",
+   "nombre": "San Francisco",
+   "largo_m": 8.786,
+   "veces": 1
+  },
+  {
+   "arco": 1570,
+   "de": "1083012201",
+   "a": "13593893417",
+   "nombre": "San Francisco",
+   "largo_m": 6.053,
+   "veces": 1
+  },
+  {
+   "arco": 1572,
+   "de": "13593893417",
+   "a": "269843151",
+   "nombre": "San Francisco",
+   "largo_m": 41.129,
+   "veces": 1
+  },
+  {
+   "arco": 1574,
+   "de": "269843151",
+   "a": "9147027470",
+   "nombre": "San Francisco",
+   "largo_m": 52.118,
+   "veces": 1
+  },
+  {
+   "arco": 1576,
+   "de": "9147027470",
+   "a": "275518849",
+   "nombre": "San Francisco",
+   "largo_m": 5.95,
+   "veces": 1
+  },
+  {
+   "arco": 1578,
+   "de": "275518849",
+   "a": "282133632",
+   "nombre": "San Francisco",
+   "largo_m": 7.132,
+   "veces": 1
+  }
+ ]
+}

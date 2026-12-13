@@ -1,0 +1,322 @@
+[
+ {
+  "corrida": 1,
+  "horizonte": "48h",
+  "capacidad_kg": 9500.0,
+  "R10": false,
+  "filas_R10": 0,
+  "estado": "Optimal",
+  "segundos": 0.43,
+  "objetivo_relajacion_m": 23492.5,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 6533.588,
+    "m_sin_recolectar": 766.99,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.599,
+    "kg": 9500.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 0.183,
+    "vueltas_etq": 0.183,
+    "m_recolectando": 1236.356,
+    "m_sin_recolectar": 48.831,
+    "m_ida_etq_pagada": 1731.026,
+    "m_vuelta_etq": 2072.138,
+    "kg": 1734.404
+   }
+  ]
+ },
+ {
+  "corrida": 1,
+  "horizonte": "48h",
+  "capacidad_kg": 9500.0,
+  "R10": true,
+  "filas_R10": 4,
+  "estado": "Optimal",
+  "segundos": 0.58,
+  "objetivo_relajacion_m": 40318.7,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 6542.887,
+    "m_sin_recolectar": 603.798,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.599,
+    "kg": 9500.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 1227.057,
+    "m_sin_recolectar": 212.023,
+    "m_ida_etq_pagada": 9481.5,
+    "m_vuelta_etq": 11147.832,
+    "kg": 1734.404
+   }
+  ]
+ },
+ {
+  "corrida": 2,
+  "horizonte": "48h",
+  "capacidad_kg": 10925.0,
+  "R10": false,
+  "filas_R10": 0,
+  "estado": "Optimal",
+  "segundos": 0.31,
+  "objetivo_relajacion_m": 20286.6,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 7529.565,
+    "m_sin_recolectar": 817.805,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11104.404,
+    "kg": 10925.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 0.028,
+    "vueltas_etq": 0.028,
+    "m_recolectando": 240.379,
+    "m_sin_recolectar": 8.54,
+    "m_ida_etq_pagada": 268.523,
+    "m_vuelta_etq": 317.335,
+    "kg": 309.404
+   }
+  ]
+ },
+ {
+  "corrida": 2,
+  "horizonte": "48h",
+  "capacidad_kg": 10925.0,
+  "R10": true,
+  "filas_R10": 4,
+  "estado": "Optimal",
+  "segundos": 0.51,
+  "objetivo_relajacion_m": 40287.8,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 7549.522,
+    "m_sin_recolectar": 820.891,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.482,
+    "kg": 10925.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 220.422,
+    "m_sin_recolectar": 5.455,
+    "m_ida_etq_pagada": 9481.5,
+    "m_vuelta_etq": 11106.519,
+    "kg": 309.404
+   }
+  ]
+ },
+ {
+  "corrida": 4,
+  "horizonte": "72h",
+  "capacidad_kg": 9500.0,
+  "R10": false,
+  "filas_R10": 0,
+  "estado": "Optimal",
+  "segundos": 0.5,
+  "objetivo_relajacion_m": 35782.1,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 4363.72,
+    "m_sin_recolectar": 510.115,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11104.049,
+    "kg": 9500.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 0.774,
+    "vueltas_etq": 0.774,
+    "m_recolectando": 3406.224,
+    "m_sin_recolectar": 270.37,
+    "m_ida_etq_pagada": 7337.289,
+    "m_vuelta_etq": 8790.356,
+    "kg": 7351.606
+   }
+  ]
+ },
+ {
+  "corrida": 4,
+  "horizonte": "72h",
+  "capacidad_kg": 9500.0,
+  "R10": true,
+  "filas_R10": 4,
+  "estado": "Optimal",
+  "segundos": 0.49,
+  "objetivo_relajacion_m": 40437.2,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 4432.518,
+    "m_sin_recolectar": 533.86,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11104.049,
+    "kg": 9500.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 3337.426,
+    "m_sin_recolectar": 246.625,
+    "m_ida_etq_pagada": 9481.5,
+    "m_vuelta_etq": 11301.196,
+    "kg": 7351.606
+   }
+  ]
+ },
+ {
+  "corrida": 5,
+  "horizonte": "72h",
+  "capacidad_kg": 10925.0,
+  "R10": false,
+  "filas_R10": 0,
+  "estado": "Optimal",
+  "segundos": 0.42,
+  "objetivo_relajacion_m": 30973.2,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 4936.544,
+    "m_sin_recolectar": 523.327,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.873,
+    "kg": 10925.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 0.542,
+    "vueltas_etq": 0.542,
+    "m_recolectando": 2833.4,
+    "m_sin_recolectar": 270.985,
+    "m_ida_etq_pagada": 5143.534,
+    "m_vuelta_etq": 6161.489,
+    "kg": 5926.606
+   }
+  ]
+ },
+ {
+  "corrida": 5,
+  "horizonte": "72h",
+  "capacidad_kg": 10925.0,
+  "R10": true,
+  "filas_R10": 4,
+  "estado": "Optimal",
+  "segundos": 0.48,
+  "objetivo_relajacion_m": 40390.8,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 5043.524,
+    "m_sin_recolectar": 483.998,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.873,
+    "kg": 10925.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 2726.419,
+    "m_sin_recolectar": 310.313,
+    "m_ida_etq_pagada": 9481.5,
+    "m_vuelta_etq": 11241.184,
+    "kg": 5926.606
+   }
+  ]
+ },
+ {
+  "corrida": 6,
+  "horizonte": "72h",
+  "capacidad_kg": 12350.0,
+  "R10": false,
+  "filas_R10": 0,
+  "estado": "Optimal",
+  "segundos": 0.54,
+  "objetivo_relajacion_m": 27273.9,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 5501.739,
+    "m_sin_recolectar": 492.011,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.738,
+    "kg": 12350.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 0.365,
+    "vueltas_etq": 0.365,
+    "m_recolectando": 2268.205,
+    "m_sin_recolectar": 312.937,
+    "m_ida_etq_pagada": 3456.03,
+    "m_vuelta_etq": 4139.283,
+    "kg": 4501.606
+   }
+  ]
+ },
+ {
+  "corrida": 6,
+  "horizonte": "72h",
+  "capacidad_kg": 12350.0,
+  "R10": true,
+  "filas_R10": 4,
+  "estado": "Optimal",
+  "segundos": 0.43,
+  "objetivo_relajacion_m": 40355.2,
+  "viajes": [
+   {
+    "viaje": 1,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 5628.371,
+    "m_sin_recolectar": 518.212,
+    "m_ida_etq_pagada": 0.0,
+    "m_vuelta_etq": 11103.738,
+    "kg": 12350.0
+   },
+   {
+    "viaje": 2,
+    "salidas_etq": 1.0,
+    "vueltas_etq": 1.0,
+    "m_recolectando": 2141.573,
+    "m_sin_recolectar": 286.736,
+    "m_ida_etq_pagada": 9481.5,
+    "m_vuelta_etq": 11195.021,
+    "kg": 4501.606
+   }
+  ]
+ }
+]
