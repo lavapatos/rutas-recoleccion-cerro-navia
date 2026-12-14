@@ -8,10 +8,11 @@ Este código calcula el recorrido de menor distancia del camión recolector en e
 
 | Carpeta | Contenido |
 |---|---|
-| `datos/` | Instancia del sector A 03 (`instancia_A03.json`): red de calles, basura estimada por tramo, capacidades y distancias a la ETQ. Instancia de las calles del croquis A-6 (`instancia_croquis.json`) |
+| `datos/` | Instancia del sector A 03 (`instancia_A03.json`): red de calles, basura estimada por tramo, capacidades y distancias a la ETQ. Instancia de las calles del croquis A-6 (`instancia_croquis.json`). Coordenadas de las calles del sector para el mapa de la página web (`geometria_A03.json`) |
 | `modelo_exacto/` | Modelo de flujo de carga resuelto con HiGHS (`modelo_flujo_carga.py`), versión con solución inicial y restricción R10 (`modelo_con_r10.py`) y relajación lineal con y sin R10 (`relajacion_r10.py`), con sus resultados |
 | `heuristica/` | Heurística constructiva (`heuristica.py`) y búsqueda local (`busqueda_local.py`), con sus resultados |
 | `comparacion_croquis/` | Recorrido mínimo sobre las calles del croquis A-6 (`cartero_rural.py`) y su resultado |
+| `web/` | Página web que calcula la ruta con la heurística y la búsqueda local de `heuristica/` y la dibuja sobre el mapa del sector |
 | `informe/` | Informe final en PDF |
 
 Las instancias vienen armadas. La red de calles se obtuvo de OpenStreetMap y la basura por tramo se estimó con el Censo 2024 y la Cuenta Pública 2025 de la comuna. El procedimiento está en la sección III del informe.
@@ -29,6 +30,15 @@ pip install -r requirements.txt
 La heurística y la búsqueda local solo usan la biblioteca estándar de Python. El modelo exacto y la comparación con el croquis necesitan las bibliotecas de `requirements.txt`, entre ellas el solver HiGHS (`highspy`).
 
 ## Uso
+
+### Página web
+
+```bash
+pip install -r web/requirements.txt
+streamlit run web/app.py
+```
+
+Se ingresan la basura acumulada (48 o 72 horas), la capacidad del camión y los kilos de basura por persona al día. La basura de cada tramo se recalcula en proporción a ese último valor (el informe usa 1,185). La página muestra la distancia total, los viajes a la ETQ y, en los seis casos del informe, la diferencia con el óptimo de HiGHS. También dibuja la ruta sobre un mapa de OpenStreetMap, con botones y una barra para seguir al camión calle por calle, y entrega el itinerario calle por calle. Los seis casos del informe tardan entre 5 y 21 segundos en nuestro equipo.
 
 ### Heurística y búsqueda local
 
