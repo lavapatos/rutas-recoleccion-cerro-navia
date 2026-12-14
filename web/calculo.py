@@ -204,6 +204,20 @@ def mapa(geo, recorrido, filas, paso, acercar=False):
                             tooltip=f"Viaje {mv['viaje']}: "
                                     f"{geo['arcos'][mv['arco_id']]['nombre']}, pasa sin recolectar").add_to(m)
 
+    from folium.plugins import AntPath
+    for v in sorted({mv["viaje"] for mv in hecho}):
+        linea = []
+        for mv in hecho:
+            if mv["viaje"] != v:
+                continue
+            pts = ll(geo["arcos"][mv["arco_id"]]["puntos"])
+            de = geo["nodos"][mv["de"]]
+            if (pts[0][0] - de[1]) ** 2 + (pts[0][1] - de[0]) ** 2 > (pts[-1][0] - de[1]) ** 2 + (pts[-1][1] - de[0]) ** 2:
+                pts = pts[::-1]
+            linea += pts
+        AntPath(linea, color=COLORES[(v - 1) % 4], pulse_color="#ffffff", weight=3, opacity=1,
+                delay=150, dash_array=[8, 16]).add_to(m)
+
     for k, fl in enumerate(filas[:paso], start=1):
         if k == 1 or k % CADA == 0:
             _numero(m, geo["nodos"][recorrido[fl["inicio"]]["de"]], k, TEXTO)
