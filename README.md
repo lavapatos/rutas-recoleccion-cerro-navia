@@ -4,6 +4,8 @@ Grafos y Algoritmos, 2026-2. Grupo 7: Benjamín Jiménez, Benjamín Manríquez, 
 
 Este código calcula el recorrido de menor distancia del camión recolector en el sector A 03 de Cerro Navia. El camión descarga en la Estación de Transferencia de Quilicura (ETQ). El informe final está en `informe/informe_final.pdf`.
 
+Página web: https://rutas-recoleccion-cerro-navia.streamlit.app/
+
 ## Contenido
 
 | Carpeta | Contenido |
