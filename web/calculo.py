@@ -6,7 +6,6 @@ from pathlib import Path
 
 import folium
 from branca.element import MacroElement, Template
-from folium.plugins import AntPath
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "heuristica"))
@@ -17,8 +16,9 @@ from busqueda_local import mejorar, rutas_de  # noqa: E402
 LIMITE_S = 120.0
 ETQ_ROLES = ("etq_ida", "etq_vuelta")
 TASA_INFORME = 1.185  # kg por persona al día, Sección III-C del informe
-CLAROS = ["#2166ac", "#e67814", "#2e8b57", "#803ca0"]
-OSCUROS = ["#08306b", "#8c3b00", "#145028", "#461464"]
+COLORES = ["#1f5f8b", "#c4552d", "#5f7a2e", "#7a5c99"]
+TEXTO = "#24292f"
+CADA = 25  # número en el mapa cada tantos pasos
 
 
 def preparar():
@@ -85,7 +85,7 @@ def pasos(movimientos, viaje=None):
 
 def itinerario(geo, recorrido):
     """Calles en orden. Une los tramos seguidos de una misma calle con la misma acción.
-    `fin` es la cantidad de movimientos hechos al terminar la fila."""
+    `inicio` y `fin` delimitan los movimientos de la fila dentro de `recorrido`."""
     filas = []
     for k, m in enumerate(recorrido, start=1):
         calle = geo["arcos"][m["arco_id"]]["nombre"]
@@ -96,7 +96,7 @@ def itinerario(geo, recorrido):
             filas[-1]["Kilos"] += m["demanda_agregada_kg"]
         else:
             filas.append({"Viaje": m["viaje"], "Calle": calle, "Acción": accion,
-                          "Metros": m["costo_m"], "Kilos": m["demanda_agregada_kg"]})
+                          "Metros": m["costo_m"], "Kilos": m["demanda_agregada_kg"], "inicio": k - 1})
         filas[-1]["fin"] = k
         filas[-1]["carga"] = m["carga_despues_kg"]
     return filas
@@ -110,7 +110,7 @@ var ctl_{{ this.get_name() }} = L.control({position: 'topleft'});
 ctl_{{ this.get_name() }}.onAdd = function () {
     var b = L.DomUtil.create('button');
     b.innerHTML = 'Centrar mapa';
-    b.style.cssText = 'background:#fff;border:2px solid rgba(0,0,0,0.3);padding:5px 9px;font:13px sans-serif;cursor:pointer';
+    b.style.cssText = 'background:#fff;border:1px solid #17496b;color:#17496b;padding:5px 9px;font:13px sans-serif;cursor:pointer';
     L.DomEvent.disableClickPropagation(b);
     b.onclick = function () { {{ this._parent.get_name() }}.fitBounds({{ this.limites }}); };
     return b;
@@ -133,7 +133,7 @@ var ley_{{ this.get_name() }} = L.control({position: 'bottomright'});
 ley_{{ this.get_name() }}.onAdd = function () {
     var d = L.DomUtil.create('div');
     d.innerHTML = {{ this.html }};
-    d.style.cssText = 'background:#fff;padding:8px 10px;font:12px sans-serif;line-height:20px;border:1px solid #d0d0cc';
+    d.style.cssText = 'background:#fff;padding:8px 10px;font:12px sans-serif;line-height:20px;border:1px solid #dddad2;color:#24292f';
     return d;
 };
 ley_{{ this.get_name() }}.addTo({{ this._parent.get_name() }});
@@ -144,84 +144,69 @@ ley_{{ this.get_name() }}.addTo({{ this._parent.get_name() }});
         super().__init__()
         self._name = "Leyenda"
 
-        def linea(color, alto):
+        def linea(color, alto, op=1):
             return (f'<span style="display:inline-block;width:22px;height:{alto}px;background:{color};'
-                    f'margin-right:7px;vertical-align:middle"></span>')
+                    f'opacity:{op};margin-right:7px;vertical-align:middle"></span>')
 
-        def punto(relleno, borde):
-            return (f'<span style="display:inline-block;width:9px;height:9px;border-radius:50%;'
-                    f'background:{relleno};border:2px solid {borde};margin:0 11px 0 6px;'
-                    f'vertical-align:middle"></span>')
+        def punto(relleno, borde, texto=""):
+            return (f'<span style="display:inline-flex;align-items:center;justify-content:center;width:16px;'
+                    f'height:16px;border-radius:50%;background:{relleno};border:2px solid {borde};color:#fff;'
+                    f'font:600 8px sans-serif;margin:0 9px 0 3px;vertical-align:middle">{texto}</span>')
 
-        filas = [f"<div>{linea(CLAROS[(v - 1) % 4], 6)}Viaje {v}, recolecta</div>" for v in viajes]
-        filas += [f"<div>{linea('#333', 2)}Pasa sin recolectar</div>",
-                  f"<div>{punto('#fff', '#333')}Entra al sector</div>",
-                  f"<div>{punto('#333', '#333')}Sale hacia la ETQ</div>",
-                  f"<div>{punto('#dc143c', '#dc143c')}Camión</div>"]
+        filas = [f"<div>{linea(COLORES[(v - 1) % 4], 6)}Viaje {v}, recolecta</div>" for v in viajes]
+        filas += [f"<div>{linea(TEXTO, 2, .6)}Pasa sin recolectar</div>",
+                  f"<div>{punto(TEXTO, '#fff', CADA)}Paso del itinerario</div>",
+                  f"<div>{punto('#fff', TEXTO)}Camión</div>"]
         self.html = json.dumps("".join(filas))
 
 
-def mapa(geo, recorrido, hasta, acercar=False):
-    """Mapa de Leaflet: la ruta hecha hasta el movimiento `hasta`, su sentido y el camión."""
+def _numero(m, lonlat, texto, color, tam=24):
+    folium.Marker([lonlat[1], lonlat[0]], icon=folium.DivIcon(
+        icon_size=(tam, tam), icon_anchor=(tam // 2, tam // 2),
+        html=(f'<div style="width:{tam}px;height:{tam}px;border-radius:50%;background:{color};color:#fff;'
+              f'font:600 11px sans-serif;display:flex;align-items:center;justify-content:center;'
+              f'border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.4)">{texto}</div>'))).add_to(m)
+
+
+def mapa(geo, recorrido, filas, paso, acercar=False):
+    """Mapa de Leaflet con la ruta hecha hasta la fila `paso` del itinerario."""
     def ll(puntos):
         return [[p[1], p[0]] for p in puntos]
 
     lons = [p[0] for p in geo["nodos"].values()]
     lats = [p[1] for p in geo["nodos"].values()]
     limites = [[min(lats), min(lons)], [max(lats), max(lons)]]
-    hecho = recorrido[:hasta]
-    camion = geo["nodos"][hecho[-1]["a"]] if hecho else None
-    centro = [camion[1], camion[0]] if (acercar and camion) else \
-        [(min(lats) + max(lats)) / 2, (min(lons) + max(lons)) / 2]
-    m = folium.Map(location=centro, tiles=None, zoom_start=18 if (acercar and camion) else 16,
-                   control_scale=True)
+    hecho = recorrido[:filas[paso - 1]["fin"]]
+    camion = geo["nodos"][hecho[-1]["a"]]
+    if acercar:
+        m = folium.Map(location=[camion[1], camion[0]], tiles=None, zoom_start=18)
+    else:
+        m = folium.Map(tiles=None)
+        m.fit_bounds(limites)
     folium.TileLayer("OpenStreetMap").add_to(m)
     m.get_root().header.add_child(folium.Element(
-        "<style>.leaflet-tile-pane{filter:grayscale(1) brightness(1.08) contrast(0.85)}"
+        "<style>.leaflet-tile-pane{filter:grayscale(1) brightness(1.1) contrast(.8)}"
         ".leaflet-bar a,.leaflet-bar{border-radius:0!important}</style>"))
-    if not (acercar and camion):
-        m.fit_bounds(limites)
     BotonCentrar(limites).add_to(m)
     Leyenda(sorted({mv["viaje"] for mv in recorrido})).add_to(m)
     for a in geo["arcos"].values():
-        folium.PolyLine(ll(a["puntos"]), color="#8a8a8a", weight=1.5, opacity=0.7).add_to(m)
+        folium.PolyLine(ll(a["puntos"]), color="#9aa3ad", weight=1.2, opacity=0.6).add_to(m)
 
-    for k, mv in enumerate(hecho, start=1):
+    for mv in hecho:
         if mv["modo"] == "servicio":
-            folium.PolyLine(ll(geo["arcos"][mv["arco_id"]]["puntos"]),
-                            color=CLAROS[(mv["viaje"] - 1) % 4], weight=7, opacity=0.9,
-                            tooltip=f"Viaje {mv['viaje']}: "
-                                    f"{geo['arcos'][mv['arco_id']]['nombre']}, recolecta").add_to(m)
-    for k, mv in enumerate(hecho, start=1):
+            folium.PolyLine(ll(geo["arcos"][mv["arco_id"]]["puntos"]), color=COLORES[(mv["viaje"] - 1) % 4],
+                            weight=5, tooltip=f"Viaje {mv['viaje']}: "
+                                              f"{geo['arcos'][mv['arco_id']]['nombre']}, recolecta").add_to(m)
+    for mv in hecho:
         if mv["modo"] != "servicio":
-            folium.PolyLine(ll(geo["arcos"][mv["arco_id"]]["puntos"]),
-                            color=OSCUROS[(mv["viaje"] - 1) % 4], weight=3,
+            folium.PolyLine(ll(geo["arcos"][mv["arco_id"]]["puntos"]), color=COLORES[(mv["viaje"] - 1) % 4],
+                            weight=2, opacity=0.55,
                             tooltip=f"Viaje {mv['viaje']}: "
                                     f"{geo['arcos'][mv['arco_id']]['nombre']}, pasa sin recolectar").add_to(m)
 
-    # sentido de avance: una línea animada continua por viaje
-    for v in sorted({mv["viaje"] for mv in hecho}):
-        camino = []
-        for mv in hecho:
-            if mv["viaje"] == v:
-                for p in ll(geo["arcos"][mv["arco_id"]]["puntos"]):
-                    if not camino or camino[-1] != p:
-                        camino.append(p)
-        if len(camino) > 1:
-            AntPath(camino, color=OSCUROS[(v - 1) % 4], pulse_color="#ffffff", weight=2.5,
-                    delay=1200, dash_array=[8, 24], opacity=0.9).add_to(m)
-
-    for i, mv in enumerate(recorrido):
-        c = OSCUROS[(mv["viaje"] - 1) % 4]
-        if i == 0 or recorrido[i - 1]["viaje"] != mv["viaje"]:
-            lon, lat = geo["nodos"][mv["de"]]
-            folium.CircleMarker([lat, lon], radius=8, color=c, weight=3, fill=True, fill_color="#ffffff",
-                                fill_opacity=1, tooltip=f"Viaje {mv['viaje']}: entra al sector").add_to(m)
-        if i + 1 == len(recorrido) or recorrido[i + 1]["viaje"] != mv["viaje"]:
-            lon, lat = geo["nodos"][mv["a"]]
-            folium.CircleMarker([lat, lon], radius=8, color=c, weight=3, fill=True, fill_color=c,
-                                fill_opacity=1, tooltip=f"Viaje {mv['viaje']}: sale hacia la ETQ").add_to(m)
-    if camion:
-        folium.CircleMarker([camion[1], camion[0]], radius=11, color="#ffffff", weight=3, fill=True,
-                            fill_color="#dc143c", fill_opacity=1, tooltip="Camión").add_to(m)
+    for k, fl in enumerate(filas[:paso], start=1):
+        if k == 1 or k % CADA == 0:
+            _numero(m, geo["nodos"][recorrido[fl["inicio"]]["de"]], k, TEXTO)
+    folium.CircleMarker([camion[1], camion[0]], radius=10, color=TEXTO, weight=4, fill=True,
+                        fill_color="#ffffff", fill_opacity=1, tooltip="Camión").add_to(m)
     return m
